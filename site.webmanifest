@@ -1,0 +1,14 @@
+{
+  "name": "КРУГ — студия керамики",
+  "short_name": "КРУГ",
+  "description": "Студия керамики КРУГ в Москве. Пробные занятия, курсы и абонемент для новичков.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4EDE0",
+  "theme_color": "#B95838",
+  "lang": "ru",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
